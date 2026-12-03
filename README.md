@@ -4,9 +4,12 @@
 
 <br>
 
-**Developer · Visual & Audio Designer · OGFN Developer**
+**Developer · Visual & Audio Designer · OGFN Developer** 
+**Open to discussions, collaborations, and long-term development opportunities.**
 
-[Discord](https://discord.com/users/536956918393208844)
+
+
+[View My Discord Profile?](https://discord.com/users/536956918393208844)
 
 ---
 
@@ -33,9 +36,5 @@
 **Software Development** · **Reverse Engineering** · **Cybersecurity** · **Anti-Cheat Development** · **Game Development** · **OGFN Development** · **GFX / VFX / SFX** · **Video Editing** · **3D Modeling** · **UI/UX Design**
 
 ---
-
-**Open to discussions, collaborations, and long-term development opportunities.**
-
-[Discord](https://discord.com/users/536956918393208844)
 
 </div>
