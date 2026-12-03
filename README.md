@@ -4,7 +4,7 @@
 
 <br>
 
-**| Developer · Visual & Audio Designer · OGFN Dev |** 
+**| Programmer · Designer · C/S/R/E Analyst |** 
 
 **Open to discussions, collaborations, and long-term development opportunities.**
 
@@ -31,10 +31,6 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
 ---
-
-### Specializations
-
-**Software Development** · **Reverse Engineering** · **Cybersecurity** · **Anti-Cheat Development** · **Game Development** · **OGFN Development** · **GFX / VFX / SFX** · **Video Editing** · **3D Modeling** · **UI/UX Design**
 
 ---
 
