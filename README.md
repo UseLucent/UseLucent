@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://i.imgur.com/fUj94jp.png" width="60%" alt="banner" />
+<img src="https://i.imgur.com/1pCwvuO.png" width="60%" alt="banner" />
 
 <br><br>
 
