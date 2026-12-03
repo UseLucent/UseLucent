@@ -4,7 +4,8 @@
 
 <br>
 
-**Developer · Visual & Audio Designer · OGFN Developer** 
+**| Developer · Visual & Audio Designer · OGFN Developer |** 
+
 **Open to discussions, collaborations, and long-term development opportunities.**
 
 
